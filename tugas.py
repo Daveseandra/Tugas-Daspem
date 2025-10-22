@@ -5,7 +5,7 @@ print("PROGRAM HITUNG GAJI KARYAWAN")
 print("------------------------------------")
 
 nama = input("Nama Karyawan     : ")
-golongan = int(input("Golongan Jabatan  [1/2/3] : "))
+golongan = (input("Golongan Jabatan  [1/2/3] : "))
 pendidikan = input("Pendidikan [SMA/D1/D3/S1] : ")
 jamkerja = int(input("Jumlah Jam Kerja  : "))
 
